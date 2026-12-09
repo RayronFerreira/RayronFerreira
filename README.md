@@ -1,23 +1,25 @@
-  Olá! Eu sou o Rayron 
+# Olá! Eu sou o Rayron
 
 Sou formado em **Análise e Desenvolvimento de Sistemas** e estou em busca de uma oportunidade na área de desenvolvimento.
 
-Tenho conhecimentos em:
+## Tecnologias e conhecimentos
+
 - HTML
 - CSS
 - JavaScript
 - MySQL e SQL
-- Banco de Dados
+- Banco de dados
 
-   Projetos em destaque
+## Projeto em destaque
 
-    Fazenda Burger
+### Fazenda Burger
+
 Landing page responsiva para uma hamburgueria fictícia, desenvolvida com HTML e CSS.
 
-- [Ver projeto online](https://rayronferreira.github.io/Fazenda-Burger/)
-- [Ver repositório](https://github.com/RayronFerreira/Fazenda-Burger)
+- [Acessar o projeto online](https://rayronferreira.github.io/Fazenda-Burger/)
+- [Ver o código-fonte no GitHub](https://github.com/RayronFerreira/Fazenda-Burger)
 
-   Objetivo
+## Objetivo
 
 Continuar desenvolvendo minhas habilidades, colocando em prática o que aprendo e evoluindo como desenvolvedor.
 
