@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá! Eu sou o Rayron 👋
 
-<!--
-**RayronFerreira/RayronFerreira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou formado em **Análise e Desenvolvimento de Sistemas** e estou em busca de uma oportunidade na área de desenvolvimento.
 
-Here are some ideas to get you started:
+Tenho conhecimentos em:
+- HTML
+- CSS
+- JavaScript
+- MySQL e SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos em destaque
+
+### Fazenda Burger
+Landing page responsiva para uma hamburgueria fictícia, desenvolvida com HTML e CSS.
+
+- [Ver projeto online](https://rayronferreira.github.io/Fazenda-Burger/)
+- [Ver repositório](https://github.com/RayronFerreira/Fazenda-Burger)
+
+## Objetivo
+
+Continuar desenvolvendo minhas habilidades, colocando em prática o que aprendo e evoluindo como desenvolvedor.
+
+Obrigado por visitar meu perfil!
